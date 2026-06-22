@@ -33,6 +33,7 @@ clients pay for. A few recent notes:
 - **[Your AI's memory is rotting](https://gist.github.com/mploschiavo/ee99e13e7eda8c8bada1dd3f4366614d)** — decay, score, contradiction
 - **[Running a multi-agent fleet without letting it loose](https://gist.github.com/mploschiavo/303b13bfb0ba306986d65351159f294a)** — chain, gate, routing
 - **[An 8-GPU AI box, and the wiring that almost cost a board](https://gist.github.com/mploschiavo/b2bf9914bd2a9aa8b254a466585da54a)** — from the homelab where we break things first
+- **[13 PCIe slots, 6 that actually work](https://gist.github.com/mploschiavo/37be4be1c902d854d63892c3c59033a4)** — getting GPUs recognized on a mining board
 
 ## Connect
 
