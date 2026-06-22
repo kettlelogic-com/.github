@@ -38,7 +38,7 @@ clients pay for. A few recent notes:
 ## Connect
 
 - 🌐 [kettlelogic.com](https://kettlelogic.com)
-- 💼 [LinkedIn](https://www.linkedin.com/company/kettle-logic)
+- 💼 [LinkedIn](https://www.linkedin.com/company/kettlelogic)
 - ✉️ [Start a conversation](https://kettlelogic.com/contact/)
 
 <sub>We solve hard operational problems now, and productize what proves repeatable. No fake product theater.</sub>
